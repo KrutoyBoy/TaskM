@@ -1,0 +1,235 @@
+[2025-12-26T06:44:44.671+0000] {manager.py:469} INFO - Processing files using up to 1 processes at a time 
+[2025-12-26T06:44:44.672+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2025-12-26T06:44:44.672+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2025-12-26T06:44:44.672+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2025-12-26T06:44:44.675+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2025-12-26T06:44:44.876+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:44:44
+================================================================================
+[2025-12-26T06:45:15.005+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:45:15
+================================================================================
+[2025-12-26T06:45:45.668+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:45:45
+================================================================================
+[2025-12-26T06:46:16.080+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:46:16
+================================================================================
+[2025-12-26T06:46:46.357+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:46:46
+================================================================================
+[2025-12-26T06:47:16.491+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:47:16
+================================================================================
+[2025-12-26T06:47:46.658+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:47:46
+================================================================================
+[2025-12-26T06:48:16.813+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:48:16
+================================================================================
+[2025-12-26T06:48:46.940+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:48:46
+================================================================================
+[2025-12-26T06:49:17.107+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:49:17
+================================================================================
+[2025-12-26T06:49:44.705+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2025-12-26T06:49:44.732+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2025-12-26T06:49:47.246+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:49:47
+================================================================================
+[2025-12-26T06:50:17.476+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.13s           2025-12-26T06:50:17
+================================================================================
+[2025-12-26T06:50:47.682+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.15s           2025-12-26T06:50:47
+================================================================================
+[2025-12-26T06:50:56.382+0000] {manager.py:469} INFO - Processing files using up to 1 processes at a time 
+[2025-12-26T06:50:56.382+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2025-12-26T06:50:56.382+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2025-12-26T06:50:56.383+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2025-12-26T06:50:56.384+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2025-12-26T06:50:56.535+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:50:56
+================================================================================
+[2025-12-26T06:51:26.712+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:51:26
+================================================================================
+[2025-12-26T06:51:46.547+0000] {manager.py:469} INFO - Processing files using up to 1 processes at a time 
+[2025-12-26T06:51:46.549+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2025-12-26T06:51:46.549+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2025-12-26T06:51:46.550+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2025-12-26T06:51:46.555+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2025-12-26T06:51:46.721+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.10s           2025-12-26T06:51:46
+================================================================================
+[2025-12-26T06:51:57.229+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:51:57
+================================================================================
+[2025-12-26T06:52:16.859+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:52:16
+================================================================================
+[2025-12-26T06:52:27.841+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.11s           2025-12-26T06:52:27
+================================================================================
+[2025-12-26T06:52:47.105+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:52:47
+================================================================================
+[2025-12-26T06:52:58.049+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:52:58
+================================================================================
+[2025-12-26T06:53:19.209+0000] {manager.py:469} INFO - Processing files using up to 1 processes at a time 
+[2025-12-26T06:53:19.210+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2025-12-26T06:53:19.210+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2025-12-26T06:53:19.211+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2025-12-26T06:53:19.218+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2025-12-26T06:53:19.361+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.10s           2025-12-26T06:53:19
+================================================================================
+[2025-12-26T06:53:52.656+0000] {manager.py:469} INFO - Processing files using up to 1 processes at a time 
+[2025-12-26T06:53:52.657+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2025-12-26T06:53:52.660+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2025-12-26T06:53:52.661+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2025-12-26T06:53:52.681+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2025-12-26T06:53:52.870+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.10s           2025-12-26T06:53:52
+================================================================================
+[2025-12-26T06:54:23.235+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.12s           2025-12-26T06:54:23
+================================================================================
+[2025-12-26T06:54:53.801+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.14s           2025-12-26T06:54:53
+================================================================================
+[2025-12-26T06:55:24.365+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/etl_clickhouse_dm.py                           0           1  0.25s           2025-12-26T06:55:24
+================================================================================

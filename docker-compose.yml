@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:latest
+    container_name: projects-clickhouse-1
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    environment:
+      CLICKHOUSE_DB: default
+      CLICKHOUSE_USER: default
+      CLICKHOUSE_PASSWORD: 'mypassword'
+    volumes:
+      - ./ddl:/docker-entrypoint-initdb.d
+      - ./data:/var/lib/clickhouse
+
+  airflow:
+    image: apache/airflow:2.8.1-python3.10
+    container_name: projects-airflow-1
+    ports:
+      - "8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      CH_HOST: clickhouse
+      CH_PORT: 8123
+      CH_USER: default
+      CH_PASSWORD: 'mypassword'
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./requirements.txt:/requirements.txt
+    command: >
+      bash -c "pip install --no-cache-dir -r /requirements.txt && airflow standalone"
+    depends_on:
+      - clickhouse
